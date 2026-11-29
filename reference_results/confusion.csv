@@ -1,0 +1,145 @@
+target,mode,method,actual,predicted,count
+Sleep Disorder,group,HC,Insomnia,Insomnia,65
+Sleep Disorder,group,HC,Insomnia,None,10
+Sleep Disorder,group,HC,Insomnia,Sleep Apnea,2
+Sleep Disorder,group,HC,None,Insomnia,6
+Sleep Disorder,group,HC,None,None,209
+Sleep Disorder,group,HC,None,Sleep Apnea,4
+Sleep Disorder,group,HC,Sleep Apnea,Insomnia,37
+Sleep Disorder,group,HC,Sleep Apnea,None,8
+Sleep Disorder,group,HC,Sleep Apnea,Sleep Apnea,33
+Sleep Disorder,group,K2,Insomnia,Insomnia,43
+Sleep Disorder,group,K2,Insomnia,None,30
+Sleep Disorder,group,K2,Insomnia,Sleep Apnea,4
+Sleep Disorder,group,K2,None,Insomnia,8
+Sleep Disorder,group,K2,None,None,207
+Sleep Disorder,group,K2,None,Sleep Apnea,4
+Sleep Disorder,group,K2,Sleep Apnea,Insomnia,36
+Sleep Disorder,group,K2,Sleep Apnea,None,42
+Sleep Disorder,group,K2,Sleep Apnea,Sleep Apnea,0
+Sleep Disorder,group,NB,Insomnia,Insomnia,65
+Sleep Disorder,group,NB,Insomnia,None,7
+Sleep Disorder,group,NB,Insomnia,Sleep Apnea,5
+Sleep Disorder,group,NB,None,Insomnia,10
+Sleep Disorder,group,NB,None,None,201
+Sleep Disorder,group,NB,None,Sleep Apnea,8
+Sleep Disorder,group,NB,Sleep Apnea,Insomnia,12
+Sleep Disorder,group,NB,Sleep Apnea,None,5
+Sleep Disorder,group,NB,Sleep Apnea,Sleep Apnea,61
+Sleep Disorder,group,TAN,Insomnia,Insomnia,63
+Sleep Disorder,group,TAN,Insomnia,None,8
+Sleep Disorder,group,TAN,Insomnia,Sleep Apnea,6
+Sleep Disorder,group,TAN,None,Insomnia,19
+Sleep Disorder,group,TAN,None,None,194
+Sleep Disorder,group,TAN,None,Sleep Apnea,6
+Sleep Disorder,group,TAN,Sleep Apnea,Insomnia,38
+Sleep Disorder,group,TAN,Sleep Apnea,None,6
+Sleep Disorder,group,TAN,Sleep Apnea,Sleep Apnea,34
+Sleep Disorder,row,HC,Insomnia,Insomnia,63
+Sleep Disorder,row,HC,Insomnia,None,8
+Sleep Disorder,row,HC,Insomnia,Sleep Apnea,6
+Sleep Disorder,row,HC,None,Insomnia,6
+Sleep Disorder,row,HC,None,None,208
+Sleep Disorder,row,HC,None,Sleep Apnea,5
+Sleep Disorder,row,HC,Sleep Apnea,Insomnia,7
+Sleep Disorder,row,HC,Sleep Apnea,None,6
+Sleep Disorder,row,HC,Sleep Apnea,Sleep Apnea,65
+Sleep Disorder,row,K2,Insomnia,Insomnia,65
+Sleep Disorder,row,K2,Insomnia,None,8
+Sleep Disorder,row,K2,Insomnia,Sleep Apnea,4
+Sleep Disorder,row,K2,None,Insomnia,7
+Sleep Disorder,row,K2,None,None,203
+Sleep Disorder,row,K2,None,Sleep Apnea,9
+Sleep Disorder,row,K2,Sleep Apnea,Insomnia,5
+Sleep Disorder,row,K2,Sleep Apnea,None,10
+Sleep Disorder,row,K2,Sleep Apnea,Sleep Apnea,63
+Sleep Disorder,row,NB,Insomnia,Insomnia,65
+Sleep Disorder,row,NB,Insomnia,None,8
+Sleep Disorder,row,NB,Insomnia,Sleep Apnea,4
+Sleep Disorder,row,NB,None,Insomnia,9
+Sleep Disorder,row,NB,None,None,203
+Sleep Disorder,row,NB,None,Sleep Apnea,7
+Sleep Disorder,row,NB,Sleep Apnea,Insomnia,10
+Sleep Disorder,row,NB,Sleep Apnea,None,6
+Sleep Disorder,row,NB,Sleep Apnea,Sleep Apnea,62
+Sleep Disorder,row,TAN,Insomnia,Insomnia,64
+Sleep Disorder,row,TAN,Insomnia,None,7
+Sleep Disorder,row,TAN,Insomnia,Sleep Apnea,6
+Sleep Disorder,row,TAN,None,Insomnia,6
+Sleep Disorder,row,TAN,None,None,204
+Sleep Disorder,row,TAN,None,Sleep Apnea,9
+Sleep Disorder,row,TAN,Sleep Apnea,Insomnia,7
+Sleep Disorder,row,TAN,Sleep Apnea,None,5
+Sleep Disorder,row,TAN,Sleep Apnea,Sleep Apnea,66
+Stress Level,group,HC,High,High,106
+Stress Level,group,HC,High,Low,1
+Stress Level,group,HC,High,Moderate,13
+Stress Level,group,HC,Low,High,2
+Stress Level,group,HC,Low,Low,136
+Stress Level,group,HC,Low,Moderate,3
+Stress Level,group,HC,Moderate,High,5
+Stress Level,group,HC,Moderate,Low,8
+Stress Level,group,HC,Moderate,Moderate,100
+Stress Level,group,K2,High,High,106
+Stress Level,group,K2,High,Low,0
+Stress Level,group,K2,High,Moderate,14
+Stress Level,group,K2,Low,High,10
+Stress Level,group,K2,Low,Low,118
+Stress Level,group,K2,Low,Moderate,13
+Stress Level,group,K2,Moderate,High,4
+Stress Level,group,K2,Moderate,Low,7
+Stress Level,group,K2,Moderate,Moderate,102
+Stress Level,group,NB,High,High,113
+Stress Level,group,NB,High,Low,5
+Stress Level,group,NB,High,Moderate,2
+Stress Level,group,NB,Low,High,0
+Stress Level,group,NB,Low,Low,130
+Stress Level,group,NB,Low,Moderate,11
+Stress Level,group,NB,Moderate,High,8
+Stress Level,group,NB,Moderate,Low,6
+Stress Level,group,NB,Moderate,Moderate,99
+Stress Level,group,TAN,High,High,107
+Stress Level,group,TAN,High,Low,6
+Stress Level,group,TAN,High,Moderate,7
+Stress Level,group,TAN,Low,High,0
+Stress Level,group,TAN,Low,Low,132
+Stress Level,group,TAN,Low,Moderate,9
+Stress Level,group,TAN,Moderate,High,5
+Stress Level,group,TAN,Moderate,Low,8
+Stress Level,group,TAN,Moderate,Moderate,100
+Stress Level,row,HC,High,High,113
+Stress Level,row,HC,High,Low,1
+Stress Level,row,HC,High,Moderate,6
+Stress Level,row,HC,Low,High,1
+Stress Level,row,HC,Low,Low,139
+Stress Level,row,HC,Low,Moderate,1
+Stress Level,row,HC,Moderate,High,1
+Stress Level,row,HC,Moderate,Low,8
+Stress Level,row,HC,Moderate,Moderate,104
+Stress Level,row,K2,High,High,113
+Stress Level,row,K2,High,Low,0
+Stress Level,row,K2,High,Moderate,7
+Stress Level,row,K2,Low,High,0
+Stress Level,row,K2,Low,Low,140
+Stress Level,row,K2,Low,Moderate,1
+Stress Level,row,K2,Moderate,High,4
+Stress Level,row,K2,Moderate,Low,7
+Stress Level,row,K2,Moderate,Moderate,102
+Stress Level,row,NB,High,High,118
+Stress Level,row,NB,High,Low,1
+Stress Level,row,NB,High,Moderate,1
+Stress Level,row,NB,Low,High,0
+Stress Level,row,NB,Low,Low,133
+Stress Level,row,NB,Low,Moderate,8
+Stress Level,row,NB,Moderate,High,6
+Stress Level,row,NB,Moderate,Low,6
+Stress Level,row,NB,Moderate,Moderate,101
+Stress Level,row,TAN,High,High,119
+Stress Level,row,TAN,High,Low,1
+Stress Level,row,TAN,High,Moderate,0
+Stress Level,row,TAN,Low,High,0
+Stress Level,row,TAN,Low,Low,134
+Stress Level,row,TAN,Low,Moderate,7
+Stress Level,row,TAN,Moderate,High,4
+Stress Level,row,TAN,Moderate,Low,8
+Stress Level,row,TAN,Moderate,Moderate,101

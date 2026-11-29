@@ -1,0 +1,29 @@
+parent,child
+Age,Sleep Duration
+Quality,Sleep Duration
+Heart Rate,Sleep Duration
+Steps,Age
+Heart Rate,Age
+Blood Pressure,Age
+Quality,Stress Level
+BMI,Stress Level
+Blood Pressure,Stress Level
+Sleep Duration,Activity
+Age,Activity
+BMI,Activity
+Stress Level,Steps
+BMI,Steps
+Blood Pressure,Steps
+Sleep Disorder,Quality
+Stress Level,Heart Rate
+Steps,Heart Rate
+BMI,Heart Rate
+Age,Occupation
+Stress Level,Occupation
+Activity,Occupation
+Age,Gender
+Stress Level,Gender
+BMI,Gender
+Quality,BMI
+Blood Pressure,BMI
+Sleep Disorder,Blood Pressure

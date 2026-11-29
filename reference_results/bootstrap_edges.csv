@@ -1,0 +1,67 @@
+node1,node2,frequency,reference
+Sleep Duration,Age,0.58,True
+Sleep Duration,Stress Level,0.18,False
+Sleep Duration,Activity,0.94,True
+Sleep Duration,Steps,0.18,False
+Sleep Duration,Quality,0.9,True
+Sleep Duration,Heart Rate,0.22,True
+Sleep Duration,Occupation,0.36,False
+Sleep Duration,Gender,0.16,False
+Sleep Duration,BMI,0.26,False
+Sleep Duration,Blood Pressure,0.16,False
+Sleep Duration,Sleep Disorder,0.02,False
+Age,Stress Level,0.18,False
+Age,Activity,0.38,True
+Age,Steps,0.6,True
+Age,Quality,0.3,False
+Age,Heart Rate,0.44,True
+Age,Occupation,0.82,True
+Age,Gender,0.76,True
+Age,BMI,0.36,False
+Age,Blood Pressure,0.8,True
+Age,Sleep Disorder,0.06,False
+Stress Level,Activity,0.22,False
+Stress Level,Steps,0.44,True
+Stress Level,Quality,0.94,True
+Stress Level,Heart Rate,0.88,True
+Stress Level,Occupation,0.68,True
+Stress Level,Gender,0.66,True
+Stress Level,BMI,0.54,True
+Stress Level,Blood Pressure,0.54,True
+Stress Level,Sleep Disorder,0.12,False
+Activity,Steps,0.44,False
+Activity,Quality,0.32,False
+Activity,Heart Rate,0.3,False
+Activity,Occupation,0.68,True
+Activity,Gender,0.1,False
+Activity,BMI,0.48,True
+Activity,Blood Pressure,0.44,False
+Activity,Sleep Disorder,0.08,False
+Steps,Quality,0.34,False
+Steps,Heart Rate,0.62,True
+Steps,Occupation,0.62,False
+Steps,Gender,0.34,False
+Steps,BMI,0.88,True
+Steps,Blood Pressure,0.26,True
+Steps,Sleep Disorder,0.04,False
+Quality,Heart Rate,0.32,False
+Quality,Occupation,0.36,False
+Quality,Gender,0.16,False
+Quality,BMI,0.68,True
+Quality,Blood Pressure,0.42,False
+Quality,Sleep Disorder,0.32,True
+Heart Rate,Occupation,0.5,False
+Heart Rate,Gender,0.24,False
+Heart Rate,BMI,0.64,True
+Heart Rate,Blood Pressure,0.34,False
+Heart Rate,Sleep Disorder,0.14,False
+Occupation,Gender,0.22,False
+Occupation,BMI,0.5,False
+Occupation,Blood Pressure,0.64,False
+Occupation,Sleep Disorder,0.1,False
+Gender,BMI,0.72,True
+Gender,Blood Pressure,0.14,False
+Gender,Sleep Disorder,0.1,False
+BMI,Blood Pressure,0.84,True
+BMI,Sleep Disorder,0.64,False
+Blood Pressure,Sleep Disorder,0.88,True

@@ -1,0 +1,20 @@
+{
+  "title": "SleepBN Profile-Aware Evaluation: Reproducibility Code",
+  "description": "Python code and selected aggregate reference results for an exploratory synthetic sleep-health benchmark study. No clinical validation is claimed. Original categorical input excluded pending redistribution permission.",
+  "creators": [
+    {
+      "name": "Galiatsatos, Dimitrios",
+      "affiliation": "Hellenic Open University",
+      "orcid": "0009-0005-5232-1425"
+    }
+  ],
+  "upload_type": "software",
+  "version": "1.0.0",
+  "keywords": [
+    "Bayesian networks",
+    "sleep disorder",
+    "stress",
+    "grouped cross-validation",
+    "synthetic benchmark"
+  ]
+}
