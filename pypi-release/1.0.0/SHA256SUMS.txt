@@ -1,0 +1,2 @@
+d2040bc7bad13750ab7aeb0ca4f3f40635d0709a52796cb73e2b0043d13539b7  dist/sleepbn_profile_aware-1.0.0-py3-none-any.whl
+0cc7c7604e220988595f920aeda994b96c31dcafecd49880c15e9dc36bdc2f7a  dist/sleepbn_profile_aware-1.0.0.tar.gz
